@@ -1,0 +1,2 @@
+# Use public/ as the document root. Deny project-root access through Apache.
+Require all denied
